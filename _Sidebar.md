@@ -1,5 +1,6 @@
 **Wikipedia Through Time.**
 
+- [[Priority Plan]]
 - [[Organizer Asks]]
 - [[Home]]
 - [[The Challenge]]

@@ -6,7 +6,7 @@ Our ideas are tracked as GitHub Issues with the `idea` label.
 
 ## Start here
 
-[[Organizer Asks]] is a checklist of every explicit ask from MariaDB and from Junction. Use it to check our submission.
+[[Priority Plan]] ranks the asks by value per hour, with a time plan to the deadline. [[Organizer Asks]] is a checklist of every explicit ask from MariaDB and from Junction. Use it to check our submission.
 
 ## The challenge in short
 
@@ -66,6 +66,7 @@ See [[Event Rules and Deadlines]] for the full list and the known conflicts.
 
 | Page | Content |
 |---|---|
+| [[Priority Plan]] | The asks ranked by value per hour, gates, time plan and cut lines |
 | [[Organizer Asks]] | Checklist of every explicit ask from MariaDB and Junction |
 | [[The Challenge]] | The full challenge text, as Junction published it |
 | [[Judging and Prizes]] | Criteria, weights, prizes, and how Junction judging works |
