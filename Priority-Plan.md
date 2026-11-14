@@ -6,15 +6,15 @@ estimates, not measurements. Update the "Status" columns as work moves.
 
 ## Work now (live list)
 
-Last updated: Saturday 14 November, 17:10 Helsinki time. This list is re-ranked after every finished task,
+Last updated: Saturday 14 November, 17:30 Helsinki time. This list is re-ranked after every finished task,
 by the CD3 scoring below: the item that adds the most value per hour of your attention, with gates in their
 time slots and long machine jobs started early. Take the top item that has your name on it.
 
 | # | Item | Owner | Asks | Status | Next step |
 |---|---|---|---|---|---|
-| 1 | Mentor check (15 min): show the AS OF query and the vector query; ask what "scales" means to the judges | Oskari | M19, M36 | Not started | Find a MariaDB mentor (Kaj Arnö, Robert Silén) before they leave |
-| 2 | All data in one table: L (~549k articles) into the main system-versioned table; FULLTEXT search over all ~568k | Agent | M12, M13, M19, M33 | Running | Load starts on the box; articles appear while it runs |
-| 3 | Vectors: one per article (current version) in `article_vector`; hybrid search; retrieval and "then vs now" in Ask | Agent | M4, M10–M12, M17, M23, M32 | Running: all 19,742 M articles embedded; L embedding on the A100 next (~3 h) | Vector search over S, then retrieval in Ask and Learn |
+| 1 | Mentor check (15 min): show the AS OF query and the vector query; ask what "scales" means to the judges | Oskari | M19, M36 | Partly done: mentors advised VECTOR INDEX M=16, ef_search=80 for 100% recall | Still ask what "scales" means to the judges |
+| 2 | All data in one table: L (~549k articles) into the main system-versioned table; FULLTEXT search over all ~568k | Agent | M12, M13, M19, M33 | Done: 568,873 articles in one table; FULLTEXT p50 51 ms over all of them | `L=1 server/local.sh` for laptops |
+| 3 | Vectors: one per article (current version) in `article_vector`; hybrid search; retrieval and "then vs now" in Ask | Agent | M4, M10–M12, M17, M23, M32 | Running: M vectors done and downloadable (`VECTORS=1`); L embedding on the A100 (~2 h left); hybrid search live | Vector search over S, then retrieval in Ask and Learn |
 | 4 | Pitch deck v1 PDF, 6 slides (gate G2) | Designer | J21 | Not started | Due 23:00 |
 | 5 | Fill the submission form fields; track "both" (gate G3) | Oskari | J8, J11–J15, J17–J20, J22–J23, M3 | Not started | 30 minutes; set FINAL by Sunday 09:00 |
 | 6 | README for judges: the 3 key SQL statements, scale table, architecture | Agent | M12, M13, J17, J18 | Blocked by 2 and 3 (needs the numbers) | Start when the loads finish |
