@@ -17,9 +17,9 @@ time slots and long machine jobs started early. Take the top item that has your 
 | 3 | Vectors: one per article (current version) in `article_vector`; hybrid search; retrieval and "then vs now" in Ask | Agent | M4, M10–M12, M17, M23, M32 | Running: all 19,742 M articles embedded; L embedding on the A100 next (~3 h) | Vector search over S, then retrieval in Ask and Learn |
 | 4 | Pitch deck v1 PDF, 6 slides (gate G2) | Designer | J21 | Not started | Due 23:00 |
 | 5 | Fill the submission form fields; track "both" (gate G3) | Oskari | J8, J11–J15, J17–J20, J22–J23, M3 | Not started | 30 minutes; set FINAL by Sunday 09:00 |
-| 6 | README for judges: the 3 key SQL statements, scale table, architecture | Agent | M12, M13, J17, J18 | Blocked by 3 and 4 (needs the numbers) | Start when the loads finish |
+| 6 | README for judges: the 3 key SQL statements, scale table, architecture | Agent | M12, M13, J17, J18 | Blocked by 2 and 3 (needs the numbers) | Start when the loads finish |
 | 7 | Record and upload the 2-minute video v1 (gate G1) | Oskari + designer | J16 | Not started | 23:00–00:30, from the frozen build |
-| 8 | Cross-language row in Find (fi/sv/en) | Agent | M26, M16 | Waiting | Only if 4 works by 21:00 |
+| 8 | Cross-language row in Find (fi/sv/en) | Agent | M26, M16 | Waiting | Only if 3 works by 21:00 |
 
 Done today: the 2-minute story; local setup tested on Oskari's laptop (all of M in about 15 min); real backend and cloud deploy; all of M in one system-versioned table; Ask, Find, Learn with live
 steps and verified-quote tooltips; infobox rendering; Explore rework (two-step expansion, undo, labels);
