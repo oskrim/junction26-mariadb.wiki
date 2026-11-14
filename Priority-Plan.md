@@ -70,3 +70,75 @@ Attention budget: engineer about 6.5 hours, designer about 4.5 hours. Both fit w
 1. **An NPOV or bias-detection feature (M20, M30).** It is a "keep in mind", not a criterion. Verified quotes from a dated version already answer it; say so in one sentence.
 2. **Embed M's 862,076 versions or L ourselves.** The vectors of S are ready-made and prove native vector search. More vectors cost GPU hours and network risk for no extra rubric point. L proves scale with FULLTEXT and row counts.
 3. **A fourth view, or more polish on the 3D History view.** Originality (M16) is already the strongest criterion. The gaps are M12, M13 and M15, and every hour belongs there.
+
+## Every ask, placed
+
+Each ask from [[Organizer Asks]] and where it stands in this plan. "Met" means a feature that is live today
+already answers it. "Rank N" and "G N" point to the tables above.
+
+### MariaDB
+
+| Ask | Short form | Placement |
+|---|---|---|
+| M1 | Build a missing or underused tool for Wikipedia | Met |
+| M2 | MariaDB at the core | Met |
+| M3 | Pick a track: RAG, SVT or both | G3: "both" once rank 4 works; "SVT" if not |
+| M4 | RAG with MariaDB vector search, grounded and cited answers | Rank 4 (answers are grounded and cited today, but without vector search) |
+| M5 | Example: research assistant for the history of Finland | Met in part by Ask and Learn; rank 4 makes it real RAG |
+| M6 | SVT: tools that query how knowledge changes | Met |
+| M7 | Example: what an article said on any date | Met (Article view at any version, History panel) |
+| M8 | Example: surface edit wars | Met (History: revert detection and edit-war replay) |
+| M9 | Example: how the story of an event was rewritten | Met in part (History, Find "since when"); rank 4 "then vs now" makes it explicit |
+| M10 | Both tracks combined | Rank 4 |
+| M11 | Example: "what did Wikipedia say in 2015, and what changed since?" | Rank 4 ("then vs now") |
+| M12 | Judged: effective and creative use of MariaDB | Ranks 3 and 4 |
+| M13 | Judged: execution and scalability across the datasets | Rank 3 |
+| M14 | Judged: usefulness for readers or editors | Met in part; rank 1 (the story names the user) |
+| M15 | Judged: design and demo quality | Ranks 1 and 6, G1, G2 |
+| M16 | Judged: originality | Strongest today; rank 7 adds to it |
+| M17 | Bonus: SVT or both tracks | Rank 4 |
+| M18 | "Most useful and original tool" | Rank 1 |
+| M19 | Scale: prototype on S, prove on L, M for history | Rank 3; mentor check in rank 2 |
+| M20 | LLM world view vs Wikipedia's NPOV | Not doing as a feature; one sentence in the story (rank 1) |
+| M21 | Choose the user group: readers, editors or both | Rank 1 |
+| M22 | Easier to digest, verify and trust | Met (Learn, verified quotes, tooltips); rank 1 tells it |
+| M23 | Example: source-grounded Q&A | Met (Ask); rank 4 adds vector retrieval |
+| M24 | Example: fact-checking assistant | Met in part: Find checks every quote against the stored text. No separate feature |
+| M25 | Example: gaps and weak spots in coverage | Not doing (no slot before the deadline) |
+| M26 | Example: compare an article between languages | Rank 7 |
+| M27 | SVT focus: time-travel tools | Met |
+| M28 | Example: point-in-time views | Met |
+| M29 | Example: change visualizations | Met (History 3D path, diffs in the panel) |
+| M30 | Example: edit wars or bias detection | Edit wars met; bias detection not doing |
+| M31 | Example: edit-history analytics | Met (edits, editors, edit wars per article) |
+| M32 | Multilingual embedding model | Rank 4 (the bge-m3 vectors of S are multilingual) |
+| M33 | Use the provided datasets S, M, L | S and M met; L in rank 3 |
+| M34 | Free choice of LLM, embeddings, frontend | Met (Gemini, bge-m3, own front end) |
+| M35 | Use the starter documentation and examples | Met (schema patterns from the starter repositories) |
+| M36 | Use the MariaDB mentors | Rank 2 |
+| CC BY-SA | Credit Wikipedia, share alike | G4 |
+
+### Junction
+
+| Ask | Short form | Placement |
+|---|---|---|
+| J1–J3 | All code written at the event, no prior project | Met |
+| J4 | Team of 1–4 | Met |
+| J5 | At least one challenge | Met |
+| J6, J7 | Friday pre-submission and team draft | Check that it exists |
+| J8 | One member creates the project submission | G3 |
+| J9 | Read the judging criteria | Done in this plan; rank 2 confirms with a mentor |
+| J10 | Fill the platform profile for recruitment | Optional, 5 minutes, not ranked |
+| J11–J15 | FINAL by 10:00; name, punchline, description, challenge, technologies | G3 |
+| J16 | 2-minute public video | G1 |
+| J17, J18 | Demo and source code links; organizers can access the source | Met (public repository, public URL); enter them in G3 |
+| J19, J20 | Source code publicity; credit choice | G3 |
+| J21 | Pitch deck PDF | G2 |
+| J22, J23 | Phone numbers, Discord usernames | G3 |
+| J24 | MIT licence | Met (LICENSE in the repository) |
+| J25–J27 | Present for live peer review; review assigned projects | G5 |
+| J28 | Peer review criteria: innovation, impact, implementation | Tie-breaker in the scoring |
+| J29 | Prepare the pitch in time | Rank 1, then rehearsal 09:00–10:00 |
+| J30, J31 | Top 5 only: practice; exactly 3 minutes plus 3 minutes of questions | Rehearsal 09:00–10:00 covers it |
+| J32–J34 | Register individually, badge visible, follow staff | At the venue |
+| J35 | Watch email | At the venue |
